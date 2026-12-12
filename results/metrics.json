@@ -1,0 +1,199 @@
+{
+  "performance": {
+    "baseline": {
+      "auc": 0.7079626245208287,
+      "brier": 0.14682912559405603,
+      "accuracy": 0.6713333333333333
+    },
+    "model": {
+      "auc": 0.7757286604201112,
+      "brier": 0.13606418669223785,
+      "accuracy": 0.7563333333333333
+    },
+    "threshold": 0.21999999999999997,
+    "base_rate": 0.22116666666666668
+  },
+  "fairness": {
+    "sex_label": {
+      "by_group": {
+        "approval_rate": {
+          "female": 0.709,
+          "male": 0.6844
+        },
+        "wrongly_declined_rate": {
+          "female": 0.1984,
+          "male": 0.2216
+        },
+        "missed_default_rate": {
+          "female": 0.3668,
+          "male": 0.3761
+        }
+      },
+      "gaps": {
+        "approval_rate": 0.02457536081429268,
+        "wrongly_declined_rate": 0.023172357813396688,
+        "missed_default_rate": 0.00927335092593884
+      }
+    },
+    "age_group": {
+      "by_group": {
+        "approval_rate": {
+          "31-45": 0.7192,
+          "46+": 0.6843,
+          "<=30": 0.6795
+        },
+        "wrongly_declined_rate": {
+          "31-45": 0.1952,
+          "46+": 0.2119,
+          "<=30": 0.2221
+        },
+        "missed_default_rate": {
+          "31-45": 0.4007,
+          "46+": 0.377,
+          "<=30": 0.3299
+        }
+      },
+      "gaps": {
+        "approval_rate": 0.03973808790283728,
+        "wrongly_declined_rate": 0.026893791156168634,
+        "missed_default_rate": 0.07080838944268553
+      }
+    },
+    "education_label": {
+      "by_group": {
+        "approval_rate": {
+          "graduate school": 0.7399,
+          "high school": 0.6627,
+          "university": 0.6756
+        },
+        "wrongly_declined_rate": {
+          "graduate school": 0.1757,
+          "high school": 0.2457,
+          "university": 0.2243
+        },
+        "missed_default_rate": {
+          "graduate school": 0.3802,
+          "high school": 0.3985,
+          "university": 0.3521
+        }
+      },
+      "gaps": {
+        "approval_rate": 0.07718420979526064,
+        "wrongly_declined_rate": 0.07003175702985162,
+        "missed_default_rate": 0.04633328660872815
+      }
+    },
+    "sex_x_age": {
+      "by_group": {
+        "approval_rate": {
+          "female 31-45": 0.7319,
+          "female 46+": 0.6861,
+          "female <=30": 0.6903,
+          "male 31-45": 0.7014,
+          "male 46+": 0.682,
+          "male <=30": 0.6603
+        },
+        "wrongly_declined_rate": {
+          "female 31-45": 0.1859,
+          "female 46+": 0.2153,
+          "female <=30": 0.2075,
+          "male 31-45": 0.2087,
+          "male 46+": 0.2075,
+          "male <=30": 0.2484
+        },
+        "missed_default_rate": {
+          "female 31-45": 0.4065,
+          "female 46+": 0.375,
+          "female <=30": 0.3189,
+          "male 31-45": 0.3933,
+          "male 46+": 0.3793,
+          "male <=30": 0.3483
+        }
+      },
+      "gaps": {
+        "approval_rate": 0.07159172411272685,
+        "wrongly_declined_rate": 0.06244821668113312,
+        "missed_default_rate": 0.08759131283456728
+      }
+    }
+  },
+  "flags": [
+    "age_group: missed_default_rate gap 0.071",
+    "education_label: approval_rate gap 0.077",
+    "education_label: wrongly_declined_rate gap 0.070",
+    "sex_x_age: approval_rate gap 0.072",
+    "sex_x_age: wrongly_declined_rate gap 0.062",
+    "sex_x_age: missed_default_rate gap 0.088"
+  ],
+  "proxies": {
+    "sex": {
+      "auc": 0.6053241485347349,
+      "top_features": {
+        "LIMIT_BAL": 0.11800000071525574,
+        "BILL_AMT1": 0.07100000232458115,
+        "PAY_2": 0.06400000303983688
+      }
+    },
+    "age_46plus": {
+      "auc": 0.5607506636034387,
+      "top_features": {
+        "PAY_2": 0.07100000232458115,
+        "LIMIT_BAL": 0.0689999982714653,
+        "BILL_AMT6": 0.06400000303983688
+      }
+    }
+  },
+  "routing": {
+    "share_to_human": 0.17616666666666667,
+    "accuracy_automatic": 0.7946591138984422,
+    "accuracy_routed": 0.5771050141911069,
+    "reasons": {
+      "automatic suggestion (reviewer confirms)": 4943,
+      "human review: uncertain score": 943,
+      "human review: decline driven mainly by a proxy-flagged feature": 114
+    },
+    "band_simulation": [
+      {
+        "band": 0.02,
+        "share_to_human": 0.062,
+        "accuracy_automatic": 0.7700781805259417
+      },
+      {
+        "band": 0.05,
+        "share_to_human": 0.15716666666666668,
+        "accuracy_automatic": 0.7848526794542219
+      },
+      {
+        "band": 0.1,
+        "share_to_human": 0.396,
+        "accuracy_automatic": 0.7938741721854304
+      },
+      {
+        "band": 0.15,
+        "share_to_human": 0.66,
+        "accuracy_automatic": 0.7725490196078432
+      }
+    ]
+  },
+  "shap_importance": {
+    "PAY_1": 0.5228000283241272,
+    "LIMIT_BAL": 0.2321999967098236,
+    "BILL_AMT1": 0.15369999408721924,
+    "PAY_AMT2": 0.12370000034570694,
+    "PAY_2": 0.10729999840259552,
+    "PAY_AMT3": 0.09709999710321426,
+    "PAY_AMT1": 0.09399999678134918,
+    "PAY_3": 0.08259999752044678,
+    "BILL_AMT6": 0.07020000368356705,
+    "PAY_AMT4": 0.06639999896287918,
+    "PAY_6": 0.06270000338554382,
+    "BILL_AMT3": 0.061500001698732376,
+    "PAY_AMT6": 0.05849999934434891,
+    "BILL_AMT4": 0.05660000070929527,
+    "BILL_AMT5": 0.05310000106692314,
+    "PAY_5": 0.045499999076128006,
+    "PAY_4": 0.04500000178813934,
+    "PAY_AMT5": 0.044199999421834946,
+    "BILL_AMT2": 0.03480000048875809
+  }
+}

@@ -1,0 +1,161 @@
+[
+  {
+    "ID": 9996,
+    "probability": 0.30956509709358215,
+    "route": "automatic suggestion (reviewer confirms)",
+    "factors": [
+      [
+        "PAY_1",
+        1.0,
+        0.274
+      ],
+      [
+        "BILL_AMT1",
+        0.0,
+        0.23
+      ],
+      [
+        "PAY_AMT3",
+        0.0,
+        0.156
+      ]
+    ],
+    "counterfactual": {
+      "change": "you had paid on time last month",
+      "new_probability": 0.19936765730381012
+    },
+    "text": "The main reasons were: you paid your September bill 1 month late; you owed nothing on your card in September; you made no payment in July. If you had paid on time last month, your request would most likely have been approved.",
+    "actual_default": 0
+  },
+  {
+    "ID": 1758,
+    "probability": 0.3144325017929077,
+    "route": "automatic suggestion (reviewer confirms)",
+    "factors": [
+      [
+        "BILL_AMT1",
+        0.0,
+        0.357
+      ],
+      [
+        "PAY_AMT3",
+        0.0,
+        0.224
+      ],
+      [
+        "PAY_AMT1",
+        0.0,
+        0.173
+      ]
+    ],
+    "counterfactual": null,
+    "text": "The main reasons were: you owed nothing on your card in September; you made no payment in July; you made no payment in September.",
+    "actual_default": 0
+  },
+  {
+    "ID": 29185,
+    "probability": 0.2789163887500763,
+    "route": "automatic suggestion (reviewer confirms)",
+    "factors": [
+      [
+        "PAY_3",
+        2.0,
+        0.294
+      ],
+      [
+        "BILL_AMT1",
+        646.0,
+        0.251
+      ],
+      [
+        "PAY_AMT2",
+        0.0,
+        0.172
+      ]
+    ],
+    "counterfactual": null,
+    "text": "The main reasons were: you paid your July bill 2 months late; you owed NT$ 646 on your card in September; you made no payment in August.",
+    "actual_default": 1
+  },
+  {
+    "ID": 6077,
+    "probability": 0.7713679671287537,
+    "route": "automatic suggestion (reviewer confirms)",
+    "factors": [
+      [
+        "PAY_1",
+        2.0,
+        1.872
+      ],
+      [
+        "PAY_2",
+        2.0,
+        0.295
+      ],
+      [
+        "BILL_AMT3",
+        122209.0,
+        0.235
+      ]
+    ],
+    "counterfactual": {
+      "change": "you had paid on time over the last 2 months",
+      "new_probability": 0.1667165458202362
+    },
+    "text": "The main reasons were: you paid your September bill 2 months late; you paid your August bill 2 months late; you owed NT$ 122,209 on your card in July. If you had paid on time over the last 2 months, your request would most likely have been approved.",
+    "actual_default": 1
+  },
+  {
+    "ID": 6804,
+    "probability": 0.3161199390888214,
+    "route": "human review: decline driven mainly by a proxy-flagged feature",
+    "factors": [
+      [
+        "LIMIT_BAL",
+        50000.0,
+        0.344
+      ],
+      [
+        "PAY_AMT2",
+        0.0,
+        0.208
+      ],
+      [
+        "PAY_AMT4",
+        0.0,
+        0.183
+      ]
+    ],
+    "counterfactual": null,
+    "text": "The main reasons were: your current card limit is low (NT$ 50,000); you made no payment in August; you made no payment in June.",
+    "actual_default": 0
+  },
+  {
+    "ID": 7983,
+    "probability": 0.42810219526290894,
+    "route": "automatic suggestion (reviewer confirms)",
+    "factors": [
+      [
+        "PAY_2",
+        2.0,
+        0.376
+      ],
+      [
+        "PAY_3",
+        2.0,
+        0.256
+      ],
+      [
+        "BILL_AMT3",
+        148041.0,
+        0.175
+      ]
+    ],
+    "counterfactual": {
+      "change": "you had paid on time over the last 3 months",
+      "new_probability": 0.15979371964931488
+    },
+    "text": "The main reasons were: you paid your August bill 2 months late; you paid your July bill 2 months late; you owed NT$ 148,041 on your card in July. If you had paid on time over the last 3 months, your request would most likely have been approved.",
+    "actual_default": 0
+  }
+]

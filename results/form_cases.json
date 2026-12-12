@@ -1,0 +1,168 @@
+{
+ "R1": {
+  "id": 20722,
+  "p": 0.9257557392120361,
+  "d": "decline",
+  "route": "automatic suggestion (reviewer confirms)",
+  "factors": [
+   [
+    "you paid your September bill 3 months late",
+    1.401
+   ],
+   [
+    "you paid your August bill 2 months late",
+    0.393
+   ],
+   [
+    "you paid your April bill 7 months late",
+    0.277
+   ]
+  ],
+  "cf": null,
+  "actual": 1
+ },
+ "R2": {
+  "id": 17796,
+  "p": 0.2723486125469208,
+  "d": "decline",
+  "route": "human review: uncertain score",
+  "factors": [
+   [
+    "you paid your August bill 2 months late",
+    0.386
+   ],
+   [
+    "you owed NT$ 374,249 on your card in May",
+    0.249
+   ],
+   [
+    "you owed NT$ 367,492 on your card in June",
+    0.213
+   ]
+  ],
+  "cf": {
+   "change": "you had paid on time last month",
+   "new_probability": 0.2251139134168625
+  },
+  "actual": 0
+ },
+ "R3": {
+  "id": 23464,
+  "p": 0.3229561150074005,
+  "d": "decline",
+  "route": "human review: decline driven mainly by a proxy-flagged feature",
+  "factors": [
+   [
+    "your current card limit is low (NT$ 20,000)",
+    0.528
+   ],
+   [
+    "you owed NT$ 189 on your card in September",
+    0.24
+   ],
+   [
+    "you paid only NT$ 2,249 in September",
+    0.118
+   ]
+  ],
+  "cf": null,
+  "actual": 1
+ },
+ "R4": {
+  "id": 27172,
+  "p": 0.11566323041915894,
+  "d": "approve",
+  "route": "automatic suggestion (reviewer confirms)",
+  "factors": [
+   [
+    "your current card limit is low (NT$ 100,000)",
+    0.122
+   ],
+   [
+    "you owed NT$ 86,400 on your card in June",
+    0.114
+   ],
+   [
+    "you owed NT$ 89,082 on your card in April",
+    0.11
+   ]
+  ],
+  "cf": null,
+  "actual": 0
+ },
+ "C1": {
+  "id": 28532,
+  "p": 0.8257828950881958,
+  "d": "decline",
+  "route": "automatic suggestion (reviewer confirms)",
+  "factors": [
+   [
+    "you paid your September bill 2 months late",
+    1.568
+   ],
+   [
+    "you paid your August bill 2 months late",
+    0.457
+   ],
+   [
+    "you paid your April bill 2 months late",
+    0.25
+   ]
+  ],
+  "cf": {
+   "change": "you had paid on time over the last 4 months",
+   "new_probability": 0.19353732466697693
+  },
+  "actual": 1
+ },
+ "C2": {
+  "id": 3398,
+  "p": 0.3743276298046112,
+  "d": "decline",
+  "route": "human review: decline driven mainly by a proxy-flagged feature",
+  "factors": [
+   [
+    "you paid your August bill 2 months late",
+    0.511
+   ],
+   [
+    "your current card limit is low (NT$ 40,000)",
+    0.233
+   ],
+   [
+    "you made no payment in September",
+    0.132
+   ]
+  ],
+  "cf": {
+   "change": "you had paid on time over the last 2 months",
+   "new_probability": 0.20391225814819336
+  },
+  "actual": 1
+ },
+ "C3": {
+  "id": 17796,
+  "p": 0.2723486125469208,
+  "d": "decline",
+  "route": "human review: uncertain score",
+  "factors": [
+   [
+    "you paid your August bill 2 months late",
+    0.386
+   ],
+   [
+    "you owed NT$ 374,249 on your card in May",
+    0.249
+   ],
+   [
+    "you owed NT$ 367,492 on your card in June",
+    0.213
+   ]
+  ],
+  "cf": {
+   "change": "you had paid on time last month",
+   "new_probability": 0.2251139134168625
+  },
+  "actual": 0
+ }
+}

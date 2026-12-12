@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+decision_log*.csv
+*.xls
+*.csv
+.agents/
+.claude/
+.vscode/
+results/hc_*
