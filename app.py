@@ -126,6 +126,16 @@ table.ab-t {{width:100%; border-collapse:collapse; font-size:14px;}}
 table.ab-t th {{text-align:left; color:#6a7385; font-weight:600; border-bottom:1px solid #e3e0d8; padding:6px 8px;}}
 table.ab-t td {{padding:6px 8px; border-bottom:1px solid #f0ede6; color:{NAVY};}}
 .late {{color:{RED}; font-weight:600;}}
+@media (max-width: 820px) {{
+  .ab-nav {{display:none;}}
+  .ab-user > div:first-child, .ab-pill {{display:none;}}
+  .ab-top {{padding:10px 14px;}}
+  .ab-brand {{font-size:18px;}}
+  .ab-tiles {{grid-template-columns:repeat(3,1fr);}}
+  .ab-value {{font-size:22px;}}
+  table.ab-t {{font-size:12.5px;}}
+  table.ab-t th, table.ab-t td {{padding:5px 4px;}}
+}}
 .ab-login {{background:white; border:1px solid #e3e0d8; border-radius:16px; padding:8px 26px 18px 26px; box-shadow:0 6px 24px rgba(20,33,61,.07);}}
 </style>""")
 
