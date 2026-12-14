@@ -284,8 +284,9 @@ if ss.role == "staff":
 
     md("<div class='ab-label' style='margin-top:6px'>Reviewer decision</div>")
     d1, d2 = st.columns([1, 2])
-    final = d1.radio("Final decision", ["approve", "decline"], index=0 if decision == "approve" else 1, horizontal=True)
-    rationale = d2.text_area("Rationale (required if you override the suggestion)", height=90)
+    final = d1.radio("Final decision", ["approve", "decline"], index=0 if decision == "approve" else 1, horizontal=True,
+                     key=f"final_{case_id}")   # one widget per case, so a choice never carries over to the next case
+    rationale = d2.text_area("Rationale (required if you override the suggestion)", height=90, key=f"rationale_{case_id}")
     if st.button("Log decision", type="primary"):
         if final != decision and not rationale.strip():
             st.error("Please give a rationale for overriding the suggestion.")
